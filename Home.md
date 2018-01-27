@@ -4,7 +4,7 @@ We will discuss the importance of project documentation at the beginning of each
 
 Here is a recap from the CS INC.ubator meeting on Friday January 26, opening at 10:00am and concluded at 12:30pm. 
 
-Present - Joanna Summer, Zane Blume-Babcock, Brandon Litzinger, Yoon ha Kim, Jordan Johnson, Matthew Little, Enoch Lee, Alex Maynard, Caleb Jones, Luis Cueva-Parra, Derek Fitterer.  ( If anyone knows of someone being left off this list, please advise ) 
+Present - Joanna Summer, Zane Blume-Babcock, Brandon Litzinger, Yoon ha Kim, Jordan Johnson, Matthew Little, Enoch Lee, Alex Maynard, Caleb Jones, Luis Cueva-Parra, Derek Fitterer, Eddie Lindsey.  ( If anyone knows of someone being left off this list, please advise ) 
 
 Project ideas: 
 1) 24 card game reading in the "Cards" from a camera, identifying the card value from 2 - 10, and then performing an analysis on the cards to find a solution == 24 using just the mathematical operator +, -, /, and *.
