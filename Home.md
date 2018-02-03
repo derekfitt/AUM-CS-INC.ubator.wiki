@@ -1,6 +1,8 @@
 Welcome to the AUM-CS-INC.ubator wiki!
 We will discuss the importance of project documentation at the beginning of each meeting moving forward.  For today until it can be updated, the first meeting recap email will serve as the starting wiki.  Anyone feel free to jump in, this is just elucidating the steps we are taking in our project so that we can show proof of design, code, and therefore rightful ownership of finished products.  So ultimately all work can be stolen at the end by an unscrupulous individual. If you did not mean for your time to be given away anonymously and without any credit given for your hard work - Document what you do!  All updates to this week in Newest First Format.
 
+03/02/2018 Added file OpenGraySave which is working code to open a .jpg image, Grayscale it, and Save it again.  Basic and works!
+
 27/01/18  Tested video capture code: Works.  Will add function to choose a stable image.  Will look further to add fx to check for colors, particularly white, black, and red for this program. 
 
 26/01/18 , adding various files from OpenCV docs for video capture and image manipulation. Please consider these initial files to evaluate code needed for project specs.
